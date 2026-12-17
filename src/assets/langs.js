@@ -44,26 +44,33 @@ export const langs = {
     contact: "Contact",
   },
   experiences: {
-    zhizhwa: {
-      title: "Zhizhwa",
-      link: "https://santirock.github.io/zhizhwa/",
-    },
-    vj: {
-      title: "VJing",
-      link: "https://vjsanti.vercel.app/",
-    },
-    points: {
-      title: "Points",
-      link: "https://santirockk.github.io/fspoints/",
-    },
-    skull: {
-      title: "Skull 3D",
-      link: "https://santirockk.github.io/test-skull/",
-    },
-    shader_model: {
+    links: {
+      zhizhwa: {
+        title: "Zhizhwa",
+        link: "https://santirock.github.io/zhizhwa/",
+      },
+      vj: {
+        title: "VJing",
+        link: "https://vjsanti.vercel.app/",
+      },
+      points: {
+        title: "Points",
+        link: "https://santirockk.github.io/fspoints/",
+      },
+      skull: {
+        title: "Skull 3D",
+        link: "https://santirockk.github.io/test-skull/",
+      },
+      shader_model: {
         title: "Shader Model",
         link: "https://santirockk.github.io/fsexample1/",
       },
+    },
+    gallery: {
+      lineas: {
+        title: "Lineas",
+      },
+    },
   },
   pedagogy: {
     workshops: {

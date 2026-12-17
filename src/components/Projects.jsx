@@ -1,4 +1,5 @@
 import "./Projects.css";
+import { Gallery } from "./Gallery";
 
 const items = ["zhizhwa", "vj", "points", "skull", "shader_model"];
 
@@ -10,17 +11,19 @@ export const Projects = ({ lang, experiences }) => {
       <ul className="projects">
         {items.map((key) => (
           <li key={key}>
-            <a href={experiences[key].link} target="_blank" className="projects__link">
+            <a href={experiences.links[key].link} target="_blank" className="projects__link">
               <img
                 src={`/imgs/exps/img_${key}.jpg`}
-                alt={experiences[key].title}
+                alt={experiences.links[key].title}
                 className="projects__img"
               />
-              <span className="projects__name">{experiences[key].title}</span>
+              <span className="projects__name">{experiences.links[key].title}</span>
             </a>
           </li>
         ))}
+        <Gallery lang={experiences}/>
       </ul>
+      
     </section>
   );
 };
